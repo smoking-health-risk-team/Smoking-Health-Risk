@@ -1,6 +1,6 @@
 # Project Name
 
-**Smoking-Health-Risk**: Exploring how smoking, alcohol, ginder, weight and sex relate to health risk in a 200,000-person health screening dataset.
+**Smoking-Health-Risk**: Exploring how smoking, alcohol, gender, weight and sex relate to health risk in a 200,000-person health screening dataset.
 
 ---
 
