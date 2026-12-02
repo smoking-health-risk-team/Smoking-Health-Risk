@@ -43,7 +43,6 @@ The raw measurements were cleaned, converted into clear health risk categories, 
 | 6. Analysis and storytelling | Compare groups, check age and sex effects, write the insights | Key findings |
 | 7. Documentation and presentation | README, data dictionary, final presentation and discussion | This repository |
 
-_Add dates or week numbers if your instructor asked for them._
 
 ---
 
@@ -57,7 +56,6 @@ _Add dates or week numbers if your instructor asked for them._
 | Interpretation | Obesity and Liver & Kidney Health pages, comparisons by age, weight and sex | _Name here_ |
 | Conclusions and documentation | Other Health Effects page, key findings, limitations, README | _Name here_ |
 
-_Fill in who did each part. With six members, some roles can have more than one person._
 
 ---
 
@@ -87,7 +85,7 @@ Indicators shown on the dashboard (based on 199,999 individuals):
 
 ## Instructor
 
-_Instructor name here_
+_Mahmoud Emad_
 
 ---
 
@@ -137,7 +135,6 @@ All five tables have 199,999 rows and a 1:1 relationship through `RowID`.
 
 ## Category Definitions
 
-The thresholds are screening-oriented, designed for early warning, not diagnosis.
 
 | Indicator | Categories and rules |
 |---|---|
@@ -173,18 +170,3 @@ The thresholds are screening-oriented, designed for early warning, not diagnosis
 - **No kidney differences:** about 94% have normal kidney status regardless of smoking or drinking (based on urine protein only).
 - **Other effects follow age and sex:** vision problems rise from 41% (ages 20-34) to 90% (65+); anemia is 12.2% in women vs 6.0% in men.
 
-## Limitations
-
-- Cross-sectional data (one screening per person): shows association, not causation.
-- Alcohol is recorded as yes / no, with no amount or frequency.
-- Thresholds are screening indicators, not diagnoses.
-- Groups differ in age and sex (the "smoking and drinking" group is mostly men), so raw group comparisons can mislead; same-sex comparisons are recommended.
-- The `Low / Non-Active Risk` group includes former smokers.
-- Kidney status uses urine protein only; serum creatinine (and eGFR) is not used.
-- Vision is a screening measurement, so "reduced vision" does not necessarily mean disease.
-
-## Possible Next Steps
-
-- Add an eGFR-based kidney assessment from serum creatinine.
-- Separate former smokers from the baseline group.
-- Longitudinal follow-up of the same individuals and a predictive model.
